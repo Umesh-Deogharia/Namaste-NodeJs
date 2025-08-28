@@ -1,0 +1,1 @@
+const URI = "mongodb+srv://NamsteMongo:nFAgZ49qIraUj8wg@cluster0.vd20duc.mongodb.net/"
